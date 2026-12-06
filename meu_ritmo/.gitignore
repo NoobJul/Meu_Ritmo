@@ -16,6 +16,7 @@ build/
 # IDE
 .idea/
 .vscode/
+*.iml
 
 # Sistema operacional
 Thumbs.db
